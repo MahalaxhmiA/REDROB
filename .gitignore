@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+output/
+venv/
+.streamlit/
+temp_jd.docx
+candidates_test.jsonl
+candidates_subset.jsonl
+candidates_demo.jsonl
+pipeline.log

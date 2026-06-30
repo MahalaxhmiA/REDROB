@@ -1,0 +1,17 @@
+sequenceDiagram
+    participant U as User
+    participant A as Streamlit App
+    participant P as Pipeline
+    participant L as LLM
+    participant V as VectorStore
+    
+    U->>A: Upload JD
+    A->>P: Parse JD
+    P->>L: Extract semantic requirements
+    L-->>P: Structured JD
+    P->>V: Search candidates
+    V-->>P: Top-K candidates
+    P->>L: Explain Top Rankings
+    L-->>P: Reasoning & Match %
+    P-->>A: Display Rankings
+    A-->>U: Download CSV

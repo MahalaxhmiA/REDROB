@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+faiss-cpu
+sentence-transformers
+torch
+python-docx
+pyyaml
+pydantic
+openai
+python-dotenv
+matplotlib
+seaborn
+plotly
+scikit-learn
+tqdm

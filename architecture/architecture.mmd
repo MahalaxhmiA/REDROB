@@ -1,0 +1,22 @@
+graph TD
+    JD[Job Description .docx] --> JP[JD Parser LLM]
+    JP --> JS[Structured JD]
+    
+    CAND[Candidates .jsonl] --> CL[Candidate Loader]
+    CL --> CP[Preprocessor]
+    CP --> CT[Semantic Text]
+    
+    CT --> EE[Embedding Engine BGE-large]
+    EE --> VS[Vector Store FAISS]
+    
+    JS --> RT[Retriever Top-K]
+    VS --> RT
+    RT --> RC[Retrieved Candidates]
+    
+    RC --> RK[Reranker Cross-Encoder]
+    JS --> RK
+    RK --> SC[Scoring Engine]
+    
+    SC --> EX[Explainer LLM]
+    EX --> SB[Submission Generator]
+    SB --> CSV[Final Rankings CSV]
