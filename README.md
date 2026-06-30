@@ -43,8 +43,8 @@ The system is designed with a modular architecture to ensure scalability, mainta
 ### Steps
 1. Clone the repository:
    ```bash
-   git clone https://github.com/manus-ai/redrob-ai-recruiter.git
-   cd redrob-ai-recruiter
+   git clone https://github.com/MahalaxhmiA/REDROB.git
+   cd REDROB
    ```
 2. Install dependencies:
    ```bash
@@ -75,7 +75,7 @@ Access the app in your web browser at the address provided by Streamlit (usually
 
 ## 7. Project Structure
 ```
-redrob-ai-recruiter/
+REDROB/
 ├── configs/
 │   └── config.yaml
 ├── data/
